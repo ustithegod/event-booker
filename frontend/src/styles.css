@@ -1,0 +1,193 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", sans-serif;
+  line-height: 1.4;
+  color: #17202a;
+  background: linear-gradient(180deg, #f4efe7 0%, #eef4f7 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  background: #1c6e8c;
+  color: white;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+input {
+  width: 100%;
+  border: 1px solid #c8d6df;
+  border-radius: 10px;
+  padding: 0.75rem 0.9rem;
+  background: white;
+}
+
+.shell {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: end;
+  margin-bottom: 2rem;
+}
+
+.topbar h1 {
+  margin: 0.2rem 0 0;
+  font-size: 2.3rem;
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  color: #6b7a85;
+}
+
+.nav {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #0c3c52;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid #d6e1e8;
+  border-radius: 999px;
+  padding: 0.6rem 1rem;
+}
+
+.nav a.router-link-active {
+  background: #0c3c52;
+  color: white;
+}
+
+.page-grid {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 1.25rem;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.grid.two {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.panel {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid #d8e2e8;
+  border-radius: 18px;
+  padding: 1.1rem;
+  backdrop-filter: blur(10px);
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.panel h2,
+.panel h3 {
+  margin: 0;
+}
+
+.muted,
+.empty-state {
+  color: #697784;
+}
+
+.ok-text {
+  color: #1d6b45;
+}
+
+.ghost-button {
+  background: white;
+  color: #0c3c52;
+  border: 1px solid #bcd1dc;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  text-align: left;
+  padding: 0.8rem 0.6rem;
+  border-bottom: 1px solid #e3eaee;
+  vertical-align: middle;
+}
+
+.badge {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 0.28rem 0.6rem;
+  font-size: 0.85rem;
+}
+
+.badge-pending {
+  background: #fff0c2;
+}
+
+.badge-confirmed {
+  background: #d4f5df;
+}
+
+.badge-expired {
+  background: #f7d8d8;
+}
+
+.mono {
+  font-family: monospace;
+}
+
+@media (max-width: 960px) {
+  .page-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .grid.two {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    flex-direction: column;
+    align-items: start;
+  }
+}
